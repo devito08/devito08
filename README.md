@@ -24,9 +24,9 @@ A passionate Full Stack developer from India
 
 
 ### 💻 Workspace Spec
-<img height="30" src="https://img.shields.io/badge/Windows-HP_VICTUS-0078D6?style=for-the-badge&logo=windows&logoColor=white"/><img height="30" src="https://img.shields.io/badge/NVIDIA-RTX3050-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/> <img height="30" src="https://img.shields.io/badge/Intel-Core_i5_12th-0071C5?style=for-the-badge&logo=intel&logoColor=white"/>  
+<img height="30" src="https://img.shields.io/badge/Windows-HP_VICTUS-0078D6?style=for-the-badge&logo=windows&logoColor=white"/> <img height="30" src="https://img.shields.io/badge/NVIDIA-RTX3050-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/> <img height="30" src="https://img.shields.io/badge/Intel-Core_i5_12th-0071C5?style=for-the-badge&logo=intel&logoColor=white"/>  
 
-[![Danny's GitHub stats](https://github-readme-stats.vercel.app/api?username=hareesh-r&theme=dark&show_icons=true&&hide=issues,contribs)](https://github-readme-stats.vercel.app/api?username=devito08&theme=dark&show_icons=true&&hide=issues,contribs)https://github-readme-stats.vercel.app/api?username=devito08&theme=dark&show_icons=true&&hide=issues,contribs
+[![Danny's GitHub stats](https://github-readme-stats.vercel.app/api?username=devito08&theme=dark&show_icons=true&&hide=issues,contribs)](https://github-readme-stats.vercel.app/api?username=devito08&theme=dark&show_icons=true&&hide=issues,contribs)
 
 ![LeetCode Stats](https://leetcard.jacoblin.cool/Danny_Devito?theme=dark&font=Mada)
 
